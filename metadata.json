@@ -1,0 +1,6 @@
+{
+  "name": "Help",
+  "description": "An interactive real-time peer-to-peer delivery and chore tracking application with built-in route mapping, shopping checklists, live messaging, and Gemini-powered smart list recommendations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
